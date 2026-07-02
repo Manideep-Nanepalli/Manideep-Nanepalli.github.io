@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N.V.S. Manideep — Deep Learning & AI Researcher</title>
+    <meta name="description" content="Portfolio of N.V.S. Manideep — Deep Learning & AI Researcher specializing in Medical Image Analysis, Computer Vision, and NLP at the intersection of AI and Healthcare.">
+    <meta name="keywords" content="Manideep, Deep Learning, AI Researcher, Medical Image Analysis, Computer Vision, NLP, Healthcare AI">
+    <meta name="author" content="N.V.S. Manideep">
+
+    <meta property="og:title" content="N.V.S. Manideep — Deep Learning & AI Researcher">
+    <meta property="og:description" content="Deep Learning & AI Researcher working at the intersection of AI and Healthcare.">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>NVS<span class="logo-dot">.</span>M<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#publications">Publications</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode">
+                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-badge animate-fade-in">
+                <span class="status-dot"></span>
+                Currently researching at IISc Bangalore
+            </div>
+            <h1 class="hero-name animate-fade-in-up">
+                N.V.S. <span class="highlight">Manideep</span>
+            </h1>
+            <div class="hero-typing animate-fade-in-up delay-1">
+                <span class="typing-prefix">I work on</span>
+                <span class="typing-text" id="typing-text"></span>
+                <span class="typing-cursor">|</span>
+            </div>
+            <p class="hero-description animate-fade-in-up delay-2">
+                Deep Learning & AI Researcher working at the intersection of
+                <strong>Multimodal Learning</strong> and <strong>Healthcare AI</strong>,
+                bridging foundational research and real-world deployment.
+            </p>
+            <div class="hero-buttons animate-fade-in-up delay-3">
+                <a href="#publications" class="btn btn-primary">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                    View Publications
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    Get in Touch
+                </a>
+            </div>
+            <div class="hero-socials animate-fade-in-up delay-4">
+                <a href="http://www.linkedin.com/in/venkata-sai-manideep-nanepalli-42bab3261/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                </a>
+                <a href="https://github.com/Manideep-Nanepalli/" target="_blank" rel="noopener" aria-label="GitHub">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                </a>
+                <a href="https://scholar.google.com/citations?user=LLEwvPwAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="Google Scholar">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
+                </a>
+                <a href="mailto:nanepallimanideep@gmail.com" aria-label="Email">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </a>
+            </div>
+        </div>
+        <div class="hero-stats animate-fade-in-up delay-5">
+            <div class="stat">
+                <span class="stat-number" data-target="2" data-suffix="+">0</span>
+                <span class="stat-label">Publications</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number" data-target="2">0</span>
+                <span class="stat-label">Research Internships</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number" data-target="94.35" data-suffix="%" data-decimal="true">0</span>
+                <span class="stat-label">SOTA Dice Score</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number" data-target="9.06" data-decimal="true">0</span>
+                <span class="stat-label">CGPA</span>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator" aria-label="Scroll to about section">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </a>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="section-number">01.</span> About Me
+            </h2>
+            <div class="about-grid">
+                <div class="about-image animate-on-scroll">
+                    <div class="image-wrapper">
+                        <img src="assets/Manideep.jpeg" alt="N.V.S. Manideep" loading="lazy">
+                        <div class="image-border"></div>
+                    </div>
+                </div>
+                <div class="about-content animate-on-scroll">
+                    <p>
+                        I'm a <strong>Deep Learning & AI Researcher</strong> with applied expertise in
+                        <span class="text-accent">Medical Image Analysis</span>,
+                        <span class="text-accent">Computer Vision</span>, and
+                        <span class="text-accent">Natural Language Processing</span>,
+                        working at the intersection of <strong>Multimodal Learning</strong> and
+                        <strong>Healthcare AI</strong>.
+                    </p>
+                    <p>
+                        Experienced in designing, training, and rigorously evaluating
+                        <strong>CNN and Transformer-based models</strong> using PyTorch and TensorFlow,
+                        with a strong emphasis on robustness, reliability, and generalization.
+                        I translate complex, multimodal data into clinically and operationally meaningful insights.
+                    </p>
+                    <p>
+                        Currently working as an <strong>AI Research Intern</strong> at
+                        <span class="text-accent">TANUH, Indian Institute of Science (IISc Bangalore)</span>,
+                        developing novel architectures for medical image segmentation.
+                    </p>
+                    <div class="about-interests">
+                        <h3>Research Interests</h3>
+                        <div class="interest-cards">
+                            <div class="interest-card">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                                <span>Medical Imaging</span>
+                            </div>
+                            <div class="interest-card">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                                <span>Natural Language Processing</span>
+                            </div>
+                            <div class="interest-card">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                                <span>Computer Vision</span>
+                            </div>
+                            <div class="interest-card">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+                                <span>Multimodal Learning</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section class="section section-alt" id="experience">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="section-number">02.</span> Experience
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item animate-on-scroll" data-side="right">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>AI Research Intern</h3>
+                            <span class="timeline-badge">Aug 2025 – Present</span>
+                        </div>
+                        <h4 class="timeline-org">TANUH, Indian Institute of Science (IISc Bangalore)</h4>
+                        <p class="timeline-project">StitchNet: Efficient Volumetric Context Modeling for Liver Segmentation Using a 2D Deep Learning Framework</p>
+                        <ul class="timeline-details">
+                            <li>Proposed a stitching-based supervised learning strategy to encode inter-slice volumetric context within a 2D CNN pipeline, achieving 3D-like consistency without the computational overhead of full 3D models.</li>
+                            <li>Designed a parameter-efficient architecture combining a modified EfficientNet-B7 encoder with a Two-Way Feature Pyramid Network, enabling robust multi-scale feature aggregation.</li>
+                            <li>Achieved state-of-the-art performance: <strong>94.35% Dice on ATLAS23 (MRI)</strong> and <strong>92.84% Dice on IRCAD (CT)</strong>, with significantly lower FLOPs compared to 3D segmentation models.</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">PyTorch</span>
+                            <span class="tag">EfficientNet</span>
+                            <span class="tag">Medical Imaging</span>
+                            <span class="tag">Segmentation</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item animate-on-scroll" data-side="left">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>NLP Research Intern</h3>
+                            <span class="timeline-badge">May 2025 – June 2025</span>
+                        </div>
+                        <h4 class="timeline-org">National Institute of Technology, Andhra Pradesh (NIT-AP)</h4>
+                        <p class="timeline-project">KLite: Knowledge-Light Injection Framework for Efficient Stance Detection</p>
+                        <ul class="timeline-details">
+                            <li>Designed and implemented the Knowledge Searching module within a three-stage Knowledge Injection pipeline to enhance stance detection through knowledge injection into pretrained language models.</li>
+                            <li>Developed LLM-driven keyphrase extraction and target-aware retrieval strategies using the Gemini API, enabling precise semantic grounding.</li>
+                            <li>Proposed KLite, retaining <strong>over 92% of macro-F1 performance</strong> while utilizing only <strong>10% of the knowledge triplets</strong>, substantially improving efficiency.</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">NLP</span>
+                            <span class="tag">Transformers</span>
+                            <span class="tag">Gemini API</span>
+                            <span class="tag">Stance Detection</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PUBLICATIONS ===== -->
+    <section class="section" id="publications">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="section-number">03.</span> Publications
+            </h2>
+            <div class="publications-grid">
+                <div class="pub-card animate-on-scroll">
+                    <div class="pub-status published">Published</div>
+                    <h3 class="pub-title">ModernBERT for Zero-Shot Stance Detection: Pairwise Input Representations for Enhanced Performance</h3>
+                    <p class="pub-authors"><strong>N.V.S. Manideep</strong>, et al.</p>
+                    <p class="pub-venue">Proceedings of the International Conference on Emerging Trends in Computing and Intelligence (ICETCI 2025)</p>
+                    <div class="pub-highlights">
+                        <span class="pub-metric">+6% F1-score over BERT baseline</span>
+                        <span class="pub-metric">+4% F1 in low-resource settings</span>
+                    </div>
+                    <div class="pub-tags">
+                        <span class="tag">ModernBERT</span>
+                        <span class="tag">Stance Detection</span>
+                        <span class="tag">Zero-Shot</span>
+                    </div>
+                </div>
+                <div class="pub-card animate-on-scroll">
+                    <div class="pub-status under-review">Under Review</div>
+                    <h3 class="pub-title">Speckle-Aware Gradient Regularization with Positive Noise Learning for Cross-Dataset Retinal Disease Classification</h3>
+                    <p class="pub-authors"><strong>N.V.S. Manideep</strong>, et al.</p>
+                    <p class="pub-venue">Neurocomputing (Special Issue on Positive Noise Learning)</p>
+                    <div class="pub-highlights">
+                        <span class="pub-metric">Cross-Dataset Generalization</span>
+                        <span class="pub-metric">Retinal Disease Classification</span>
+                    </div>
+                    <div class="pub-tags">
+                        <span class="tag">Computer Vision</span>
+                        <span class="tag">Medical Imaging</span>
+                        <span class="tag">Noise Learning</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section section-alt" id="projects">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="section-number">04.</span> Projects
+            </h2>
+            <div class="projects-grid">
+                <div class="project-card animate-on-scroll">
+                    <div class="project-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                    </div>
+                    <h3>StitchNet</h3>
+                    <p class="project-subtitle">Liver Segmentation via 2D Framework</p>
+                    <p>Efficient volumetric context modeling achieving 3D-like consistency using a stitching-based 2D CNN pipeline with modified EfficientNet-B7 and Two-Way FPN.</p>
+                    <div class="project-metrics">
+                        <span>94.35% Dice (MRI)</span>
+                        <span>92.84% Dice (CT)</span>
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag">PyTorch</span>
+                        <span class="tag">EfficientNet-B7</span>
+                        <span class="tag">FPN</span>
+                        <span class="tag">Medical Imaging</span>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll">
+                    <div class="project-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    </div>
+                    <h3>KLite</h3>
+                    <p class="project-subtitle">Knowledge-Light Stance Detection</p>
+                    <p>Lightweight knowledge injection framework retaining 92% of macro-F1 with only 10% of knowledge triplets, using LLM-driven keyphrase extraction via Gemini API.</p>
+                    <div class="project-metrics">
+                        <span>92% F1 Retained</span>
+                        <span>10% Knowledge Used</span>
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag">NLP</span>
+                        <span class="tag">Gemini API</span>
+                        <span class="tag">PLMs</span>
+                        <span class="tag">Knowledge Injection</span>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll">
+                    <div class="project-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    </div>
+                    <h3>ModernBERT Stance Detection</h3>
+                    <p class="project-subtitle">ICETCI 2025 Publication</p>
+                    <p>First application of ModernBERT to zero-shot stance detection with pairwise input representations, on a refined VAST dataset of 10,000+ clean samples.</p>
+                    <div class="project-metrics">
+                        <span>+6% F1 over BERT</span>
+                        <span>10K+ Clean Samples</span>
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag">ModernBERT</span>
+                        <span class="tag">Zero-Shot</span>
+                        <span class="tag">Attention</span>
+                        <span class="tag">Loss Functions</span>
+                    </div>
+                </div>
+                <div class="project-card animate-on-scroll">
+                    <div class="project-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                    </div>
+                    <h3>Primate Vision</h3>
+                    <p class="project-subtitle">Real-Time Monkey Detection</p>
+                    <p>Real-time monkey detection using YOLOv8 with a custom-built, manually annotated dataset via Roboflow. Optimized for deployment on edge devices like Raspberry Pi.</p>
+                    <div class="project-metrics">
+                        <span>92.5% mAP</span>
+                        <span>Edge Deployment</span>
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag">YOLOv8</span>
+                        <span class="tag">Roboflow</span>
+                        <span class="tag">Raspberry Pi</span>
+                        <span class="tag">Object Detection</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ACHIEVEMENTS ===== -->
+    <section class="section" id="achievements">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="section-number">05.</span> Achievements
+            </h2>
+            <div class="achievements-grid">
+                <div class="achievement-card animate-on-scroll">
+                    <div class="achievement-icon trophy">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+                    </div>
+                    <div class="achievement-position">2nd Place</div>
+                    <h3>Federated Intelligence Hackathon</h3>
+                    <p class="achievement-org">National Health Authority (NHA) + IIT Kanpur + ICMR</p>
+                    <p>Diabetic Retinopathy Detection Challenge. Developed deep learning models under severe class imbalance, with three submissions ranked in the top five.</p>
+                </div>
+                <div class="achievement-card animate-on-scroll">
+                    <div class="achievement-icon medal">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                    </div>
+                    <div class="achievement-position">3rd Place</div>
+                    <h3>NHCX Hackathon</h3>
+                    <p class="achievement-org">NHA + IIT Hyderabad + NRCeS + NATHealth</p>
+                    <p>Developed an open-source microservice with an LLM-orchestrated pipeline that converts insurance policy PDFs into NHCX-compliant HL7 FHIR InsurancePlan bundles.</p>
+                </div>
+                <div class="achievement-card animate-on-scroll">
+                    <div class="achievement-icon star">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <div class="achievement-position">Medalist</div>
+                    <h3>National Science & Math Olympiads</h3>
+                    <p class="achievement-org">NSO & IMO</p>
+                    <p>Awarded medals in the National Science Olympiad (NSO) and International Mathematics Olympiad (IMO) at the school level for academic excellence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section section-alt" id="skills">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="section-number">06.</span> Technical Skills
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-category animate-on-scroll">
+                    <h3>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        Programming Languages
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">Java</span>
+                    </div>
+                </div>
+                <div class="skill-category animate-on-scroll">
+                    <h3>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+                        Deep Learning & Machine Learning
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">TensorFlow</span>
+                        <span class="skill-tag">PyTorch</span>
+                        <span class="skill-tag">Scikit-learn</span>
+                        <span class="skill-tag">Keras</span>
+                        <span class="skill-tag">CNNs</span>
+                        <span class="skill-tag">Transformers</span>
+                        <span class="skill-tag">Transfer Learning</span>
+                    </div>
+                </div>
+                <div class="skill-category animate-on-scroll">
+                    <h3>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                        Medical Image Analysis & CV
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">OpenCV</span>
+                        <span class="skill-tag">Image Classification</span>
+                        <span class="skill-tag">Image Segmentation</span>
+                        <span class="skill-tag">Model Evaluation</span>
+                    </div>
+                </div>
+                <div class="skill-category animate-on-scroll">
+                    <h3>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                        Natural Language Processing
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">BERT</span>
+                        <span class="skill-tag">ModernBERT</span>
+                        <span class="skill-tag">Tokenization</span>
+                        <span class="skill-tag">Transformers</span>
+                    </div>
+                </div>
+                <div class="skill-category animate-on-scroll">
+                    <h3>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                        Data & Analytics
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">NumPy</span>
+                        <span class="skill-tag">Feature Engineering</span>
+                        <span class="skill-tag">Matplotlib</span>
+                        <span class="skill-tag">Seaborn</span>
+                    </div>
+                </div>
+                <div class="skill-category animate-on-scroll">
+                    <h3>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                        Tools & Development
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Streamlit</span>
+                        <span class="skill-tag">Gradio</span>
+                        <span class="skill-tag">LaTeX</span>
+                        <span class="skill-tag">Jupyter Notebook</span>
+                        <span class="skill-tag">Scientific Writing</span>
+                        <span class="skill-tag">Prompt Engineering</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section class="section" id="education">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="section-number">07.</span> Education
+            </h2>
+            <div class="education-grid">
+                <div class="edu-card animate-on-scroll">
+                    <div class="edu-year">2022 – 2026</div>
+                    <div class="edu-content">
+                        <h3>Bachelor of Technology</h3>
+                        <p class="edu-major">Computer Science and Engineering</p>
+                        <p class="edu-school">Rajiv Gandhi University of Knowledge Technologies, Nuzvid</p>
+                        <div class="edu-cgpa">
+                            <span class="cgpa-label">CGPA</span>
+                            <span class="cgpa-value" data-target="9.06" data-decimal="true">0</span>
+                            <span class="cgpa-max">/ 10</span>
+                        </div>
+                        <p class="edu-coursework">Linear Algebra, Probability & Statistics, Database Management, Machine Learning, Data Structures & Algorithms</p>
+                    </div>
+                </div>
+                <div class="edu-card animate-on-scroll">
+                    <div class="edu-year">2020 – 2022</div>
+                    <div class="edu-content">
+                        <h3>Pre-University Course</h3>
+                        <p class="edu-school">Rajiv Gandhi University of Knowledge Technologies, Nuzvid</p>
+                        <div class="edu-cgpa">
+                            <span class="cgpa-label">CGPA</span>
+                            <span class="cgpa-value" data-target="9.88" data-decimal="true">0</span>
+                            <span class="cgpa-max">/ 10</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="edu-card animate-on-scroll">
+                    <div class="edu-year">2020</div>
+                    <div class="edu-content">
+                        <h3>ICSE (Class 10)</h3>
+                        <p class="edu-school">De Paul School, Visakhapatnam</p>
+                        <div class="edu-cgpa">
+                            <span class="cgpa-label">CGPA</span>
+                            <span class="cgpa-value" data-target="9.53" data-decimal="true">0</span>
+                            <span class="cgpa-max">/ 10</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CERTIFICATIONS ===== -->
+    <section class="section section-alt" id="certifications">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="section-number">08.</span> Certifications
+            </h2>
+            <div class="certifications-list">
+                <div class="cert-item animate-on-scroll">
+                    <div class="cert-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <div class="cert-info">
+                        <h4>Deep Learning Specialization</h4>
+                        <span class="cert-issuer">Coursera (DeepLearning.AI)</span>
+                    </div>
+                </div>
+                <div class="cert-item animate-on-scroll">
+                    <div class="cert-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <div class="cert-info">
+                        <h4>Supervised Machine Learning</h4>
+                        <span class="cert-issuer">Coursera (DeepLearning.AI)</span>
+                    </div>
+                </div>
+                <div class="cert-item animate-on-scroll">
+                    <div class="cert-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <div class="cert-info">
+                        <h4>Advanced Learning Algorithms</h4>
+                        <span class="cert-issuer">Coursera (DeepLearning.AI)</span>
+                    </div>
+                </div>
+                <div class="cert-item animate-on-scroll">
+                    <div class="cert-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <div class="cert-info">
+                        <h4>Python for Data Science, AI and Development</h4>
+                        <span class="cert-issuer">IBM</span>
+                    </div>
+                </div>
+                <div class="cert-item animate-on-scroll">
+                    <div class="cert-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <div class="cert-info">
+                        <h4>Databases and SQL for Data Science with Python</h4>
+                        <span class="cert-issuer">IBM</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section" id="contact">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <span class="section-number">09.</span> Get in Touch
+            </h2>
+            <div class="contact-grid">
+                <div class="contact-info animate-on-scroll">
+                    <p class="contact-description">
+                        I'm always open to discussing research collaborations, new opportunities,
+                        or interesting problems in AI and healthcare. Feel free to reach out!
+                    </p>
+                    <div class="contact-links">
+                        <a href="mailto:nanepallimanideep@gmail.com" class="contact-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            <span>nanepallimanideep@gmail.com</span>
+                        </a>
+                        <a href="http://www.linkedin.com/in/venkata-sai-manideep-nanepalli-42bab3261/" target="_blank" rel="noopener" class="contact-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://github.com/Manideep-Nanepalli/" target="_blank" rel="noopener" class="contact-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://scholar.google.com/citations?user=LLEwvPwAAAAJ&hl=en" target="_blank" rel="noopener" class="contact-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
+                            <span>Google Scholar</span>
+                        </a>
+                    </div>
+                    <div class="contact-location">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <span>Visakhapatnam, Andhra Pradesh, India</span>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper animate-on-scroll">
+                    <form class="contact-form" id="contact-form" action="https://formspree.io/f/your-form-id" method="POST">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Your message..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#hero" class="nav-logo">
+                        <span class="logo-bracket">&lt;</span>NVS<span class="logo-dot">.</span>M<span class="logo-bracket">/&gt;</span>
+                    </a>
+                    <p>Deep Learning & AI Researcher</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#publications">Publications</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-socials">
+                    <a href="http://www.linkedin.com/in/venkata-sai-manideep-nanepalli-42bab3261/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </a>
+                    <a href="https://github.com/Manideep-Nanepalli/" target="_blank" rel="noopener" aria-label="GitHub">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                    <a href="https://scholar.google.com/citations?user=LLEwvPwAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="Google Scholar">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 N.V.S. Manideep. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
